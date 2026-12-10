@@ -1,8 +1,29 @@
 {
   "version": 1,
-  "updated": "2026-10-03",
+  "updated": "2026-12-10",
   "platforms": {
     "Linux": {
+      "ede8f9dd6aaf1b003dac640fa327b53ce014e178": {
+        "expiry_base_offset": "0x2478",
+        "g_cMainCharacter": "0x1204d20",
+        "g_tInitServerTime": "0xfc4928",
+        "item_addresses": {
+          "g_pEquipInventory": "0x1204c00",
+          "g_pInventoryGuard": "0x1204bf8",
+          "g_pParamTableMgr": "0x1204c20",
+          "g_dwNextRepairTick": "0x1213838",
+          "g_nRepairIntervalMin": "0xfa5eb0",
+          "g_nRepairItemIndex": "0x1213840"
+        },
+        "character_addresses": {
+          "g_cMainCharacter": "0x1204d20",
+          "g_pCharStatus": "0xfc4900",
+          "g_szCharName": "0x1204c60",
+          "g_stCharInfo": "0x1223320",
+          "g_pPCInfo": "0xfc4a10",
+          "g_nCurrentMap": "0xfbea24"
+        }
+      },
       "0f8221d090128cdb81fab18896d640bac82802bd": {
         "expiry_base_offset": "0x2470",
         "g_cMainCharacter": "0x11807a0",
@@ -171,6 +192,90 @@
           "g_stCharInfo": "0x1206660",
           "g_pPCInfo": "0xfaa980",
           "g_nCurrentMap": "0xfa49a4"
+        }
+      },
+      "f8f648e95d6f9f98f192207924b30afc22cad317": {
+        "expiry_base_offset": "0x2480",
+        "g_cMainCharacter": "0x1206da0",
+        "g_tInitServerTime": "0xfc69a8",
+        "item_addresses": {
+          "g_pEquipInventory": "0x1206c80",
+          "g_pInventoryGuard": "0x1206c78",
+          "g_pParamTableMgr": "0x1206ca0",
+          "g_dwNextRepairTick": "0x1215880",
+          "g_nRepairIntervalMin": "0xfa7f30",
+          "g_nRepairItemIndex": "0x1215888"
+        },
+        "character_addresses": {
+          "g_cMainCharacter": "0x1206da0",
+          "g_pCharStatus": "0xfc6980",
+          "g_szCharName": "0x1206ce0",
+          "g_stCharInfo": "0x1225420",
+          "g_pPCInfo": "0xfc6a90",
+          "g_nCurrentMap": "0xfc0aa4"
+        }
+      },
+      "50c38bd582eb6f4e33206979a403f405f8cc1f9a": {
+        "expiry_base_offset": "0x2480",
+        "g_cMainCharacter": "0x10d0d40",
+        "g_tInitServerTime": "0xfb0a28",
+        "item_addresses": {
+          "g_pEquipInventory": "0x10d0c20",
+          "g_pInventoryGuard": "0x10d0c18",
+          "g_pParamTableMgr": "0x10d0c40",
+          "g_dwNextRepairTick": "0x10df860",
+          "g_nRepairIntervalMin": "0xf91f98",
+          "g_nRepairItemIndex": "0x10df868"
+        },
+        "character_addresses": {
+          "g_cMainCharacter": "0x10d0d40",
+          "g_pCharStatus": "0xfb0a00",
+          "g_szCharName": "0x10d0c80",
+          "g_stCharInfo": "0x10ef400",
+          "g_pPCInfo": "0xfb0b08",
+          "g_nCurrentMap": "0xfaab24"
+        }
+      },
+      "cbdfa0b6beb2fb2e5f6abf17216360de8a147317": {
+        "expiry_base_offset": "0x2480",
+        "g_cMainCharacter": "0x10ecd00",
+        "g_tInitServerTime": "0xfcc9e8",
+        "item_addresses": {
+          "g_pEquipInventory": "0x10ecbe0",
+          "g_pInventoryGuard": "0x10ecbd8",
+          "g_pParamTableMgr": "0x10ecc00",
+          "g_dwNextRepairTick": "0x10fba00",
+          "g_nRepairIntervalMin": "0xfadf58",
+          "g_nRepairItemIndex": "0x10fba08"
+        },
+        "character_addresses": {
+          "g_cMainCharacter": "0x10ecd00",
+          "g_pCharStatus": "0xfcc9c0",
+          "g_szCharName": "0x10ecc40",
+          "g_stCharInfo": "0x110bd60",
+          "g_pPCInfo": "0xfccac8",
+          "g_nCurrentMap": "0xfc6ae4"
+        }
+      },
+      "149db4e3e7d4225683ac2cca442faae9b9110775": {
+        "expiry_base_offset": "0x2488",
+        "g_cMainCharacter": "0x1121f70",
+        "g_tInitServerTime": "0x1001c48",
+        "item_addresses": {
+          "g_pEquipInventory": "0x1121e40",
+          "g_pInventoryGuard": "0x1121e38",
+          "g_pParamTableMgr": "0x1121e60",
+          "g_dwNextRepairTick": "0x1130a90",
+          "g_nRepairIntervalMin": "0xfe3178",
+          "g_nRepairItemIndex": "0x1130a98"
+        },
+        "character_addresses": {
+          "g_cMainCharacter": "0x1121f70",
+          "g_pCharStatus": "0x1001c20",
+          "g_szCharName": "0x1121ea0",
+          "g_stCharInfo": "0x1141760",
+          "g_pPCInfo": "0x1001d28",
+          "g_nCurrentMap": "0xffbd44"
         }
       }
     },
